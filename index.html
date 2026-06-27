@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>StudyPilot | Student Planner</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body data-page="home">
+  <header class="topbar">
+    <nav class="nav container">
+      <a class="brand" href="index.html" aria-label="StudyPilot home">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none"><path d="M6 5.5h8.5A3.5 3.5 0 0 1 18 9v10H7.5A3.5 3.5 0 0 1 4 15.5V7.5A2 2 0 0 1 6 5.5Z" stroke="currentColor" stroke-width="2"/><path d="M8 9h6M8 12.5h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span>
+        <span>StudyPilot</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" data-nav="home">Dashboard</a>
+        <a href="tasks.html" data-nav="tasks">Tasks</a>
+        <a href="planner.html" data-nav="planner">Planner</a>
+        <a href="resources.html" data-nav="resources">Resources</a>
+        <a href="contact.html" data-nav="contact">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeBtn" aria-label="Toggle theme"><span id="themeIcon">☾</span></button>
+        <button class="menu-btn" id="menuBtn" aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Semester control center</span>
+          <h1>Plan the week. Finish the work.</h1>
+          <p class="lead">StudyPilot keeps assignments, revision blocks, notes and focus sessions in one clean workspace. Everything saves inside the browser, so the planner feels fast and simple.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="tasks.html">Manage tasks</a>
+            <a class="btn btn-secondary" href="planner.html">Open planner</a>
+          </div>
+        </div>
+        <div class="card hero-panel">
+          <div class="card-inner">
+            <div class="card-title">
+              <div>
+                <h2>Today</h2>
+                <p>Your live study progress</p>
+              </div>
+            </div>
+            <div class="progress-ring" id="homeProgress"><strong>0%</strong></div>
+            <div class="metric-grid">
+              <div class="metric"><span>Total</span><strong id="homeTotal">0</strong></div>
+              <div class="metric"><span>Done</span><strong id="homeDone">0</strong></div>
+              <div class="metric"><span>Open</span><strong id="homeOpen">0</strong></div>
+            </div>
+            <div class="status-row" id="nextTaskBox">
+              <strong>No urgent task</strong><span>Add your next assignment.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid four-col">
+        <div class="stat-card"><div class="icon">✓</div><strong id="homeNext">Clear</strong><span>Next deadline</span></div>
+        <div class="stat-card"><div class="icon">⌁</div><strong>25m</strong><span>Focus timer</span></div>
+        <div class="stat-card"><div class="icon">7</div><strong>Weekly</strong><span>Study board</span></div>
+        <div class="stat-card"><div class="icon">∞</div><strong>Saved</strong><span>Offline in browser</span></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid two-col">
+        <div class="form-card">
+          <div class="card-title">
+            <div>
+              <h2>Quick task</h2>
+              <p>Add something without opening the full task manager.</p>
+            </div>
+          </div>
+          <form id="quickTaskForm">
+            <div class="field">
+              <label for="quickTitle">Task title</label>
+              <input class="input" id="quickTitle" type="text" placeholder="Example: Complete web practical" required>
+            </div>
+            <div class="field">
+              <label for="quickDue">Due date</label>
+              <input class="input" id="quickDue" type="date">
+            </div>
+            <button class="btn btn-primary" type="submit">Add to list</button>
+          </form>
+        </div>
+        <div class="panel">
+          <div class="card-title">
+            <div>
+              <h2>Study workflow</h2>
+              <p>A practical routine for busy weeks.</p>
+            </div>
+          </div>
+          <div class="grid">
+            <div class="feature-card"><h3>Capture tasks</h3><p>Record every assignment, quiz, lab sheet and presentation deadline in one place.</p></div>
+            <div class="feature-card"><h3>Block study time</h3><p>Place focused sessions on the weekly board and protect your revision time.</p></div>
+            <div class="feature-card"><h3>Review notes</h3><p>Store short notes and flashcards for fast revision before lectures and exams.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-row">
+      <span>StudyPilot student workspace</span>
+      <span>Tasks · Planner · Notes · Focus</span>
+    </div>
+  </footer>
+</body>
+</html>

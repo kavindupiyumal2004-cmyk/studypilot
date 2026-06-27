@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resources | StudyPilot</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body data-page="resources">
+  <header class="topbar">
+    <nav class="nav container">
+      <a class="brand" href="index.html"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none"><path d="M6 5.5h8.5A3.5 3.5 0 0 1 18 9v10H7.5A3.5 3.5 0 0 1 4 15.5V7.5A2 2 0 0 1 6 5.5Z" stroke="currentColor" stroke-width="2"/><path d="M8 9h6M8 12.5h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span>StudyPilot</span></a>
+      <div class="nav-links" id="navLinks"><a href="index.html" data-nav="home">Dashboard</a><a href="tasks.html" data-nav="tasks">Tasks</a><a href="planner.html" data-nav="planner">Planner</a><a href="resources.html" data-nav="resources">Resources</a><a href="contact.html" data-nav="contact">Contact</a></div>
+      <div class="nav-actions"><button class="icon-btn" id="themeBtn"><span id="themeIcon">☾</span></button><button class="menu-btn" id="menuBtn"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container page-title">
+        <div>
+          <span class="eyebrow">Resources</span>
+          <h1>Notes and flashcards.</h1>
+          <p class="lead">Keep short revision notes, quick reminders and memory cards together with your planner.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid two-col">
+        <aside class="form-card">
+          <div class="card-title"><div><h2>Add note</h2><p>Write concise study notes that are easy to review.</p></div></div>
+          <form id="noteForm">
+            <div class="field"><label for="noteTitle">Title</label><input class="input" id="noteTitle" placeholder="Important definitions" required></div>
+            <div class="field"><label for="noteTag">Tag</label><input class="input" id="noteTag" placeholder="Revision"></div>
+            <div class="field"><label for="noteBody">Note</label><textarea class="textarea" id="noteBody" placeholder="Write the main point in your own words..." required></textarea></div>
+            <button class="btn btn-primary" type="submit">Save note</button>
+          </form>
+        </aside>
+
+        <section class="panel">
+          <div class="card-title"><div><h2>Saved notes</h2><p>Search notes by title, tag or content.</p></div></div>
+          <div class="filter-bar"><input class="input" id="noteSearch" placeholder="Search notes"></div>
+          <div class="note-list" id="noteList"></div>
+        </section>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid two-col">
+        <aside class="form-card">
+          <div class="card-title"><div><h2>Create flashcard</h2><p>Use questions and short answers for fast revision.</p></div></div>
+          <form id="flashForm">
+            <div class="field"><label for="flashQuestion">Question</label><textarea class="textarea" id="flashQuestion" placeholder="What is semantic HTML?" required></textarea></div>
+            <div class="field"><label for="flashAnswer">Answer</label><textarea class="textarea" id="flashAnswer" placeholder="HTML that describes the meaning of the content." required></textarea></div>
+            <button class="btn btn-primary" type="submit">Add flashcard</button>
+          </form>
+        </aside>
+        <section class="panel">
+          <div class="card-title"><div><h2>Flashcard deck</h2><p>Test yourself one card at a time.</p></div></div>
+          <div id="flashBox"></div>
+          <div class="flash-actions" style="margin-top:14px">
+            <button class="btn btn-primary" id="showAnswer">Show answer</button>
+            <button class="btn btn-secondary" id="nextFlash">Next</button>
+            <button class="btn btn-danger" id="deleteFlash">Delete</button>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-row"><span>StudyPilot student workspace</span><span></span></div></footer>
+</body>
+</html>

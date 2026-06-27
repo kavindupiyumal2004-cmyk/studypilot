@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Planner | StudyPilot</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body data-page="planner">
+  <header class="topbar">
+    <nav class="nav container">
+      <a class="brand" href="index.html"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none"><path d="M6 5.5h8.5A3.5 3.5 0 0 1 18 9v10H7.5A3.5 3.5 0 0 1 4 15.5V7.5A2 2 0 0 1 6 5.5Z" stroke="currentColor" stroke-width="2"/><path d="M8 9h6M8 12.5h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span>StudyPilot</span></a>
+      <div class="nav-links" id="navLinks"><a href="index.html" data-nav="home">Dashboard</a><a href="tasks.html" data-nav="tasks">Tasks</a><a href="planner.html" data-nav="planner">Planner</a><a href="resources.html" data-nav="resources">Resources</a><a href="contact.html" data-nav="contact">Contact</a></div>
+      <div class="nav-actions"><button class="icon-btn" id="themeBtn"><span id="themeIcon">☾</span></button><button class="menu-btn" id="menuBtn"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container page-title">
+        <div>
+          <span class="eyebrow">Weekly planner</span>
+          <h1>Build a realistic study week.</h1>
+          <p class="lead">Plan sessions by day and use the focus timer for distraction-free revision blocks.</p>
+        </div>
+        <strong class="eyebrow" id="plannerSummary">0 planned sessions this week</strong>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid two-col">
+        <aside class="form-card">
+          <div class="card-title"><div><h2>Add study block</h2><p>Choose a day, time and subject.</p></div></div>
+          <form id="blockForm">
+            <div class="inline-fields">
+              <div class="field"><label for="blockDay">Day</label><select class="select" id="blockDay"></select></div>
+              <div class="field"><label for="blockTime">Start time</label><input class="input" id="blockTime" type="time" value="18:00"></div>
+            </div>
+            <div class="field"><label for="blockSubject">Subject</label><input class="input" id="blockSubject" placeholder="Database Systems" required></div>
+            <div class="field"><label for="blockTopic">Topic</label><input class="input" id="blockTopic" placeholder="Normalization practice"></div>
+            <button class="btn btn-primary" type="submit">Add block</button>
+          </form>
+        </aside>
+
+        <aside class="panel">
+          <div class="card-title"><div><h2>Focus timer</h2><p>25 minutes work, then take a short break.</p></div></div>
+          <div class="timer-face"><strong id="timerDisplay">25:00</strong><span class="hint">Pomodoro session</span></div>
+          <div class="timer-controls">
+            <button class="btn btn-primary" id="startTimer">Start</button>
+            <button class="btn btn-secondary" id="pauseTimer">Pause</button>
+            <button class="btn btn-soft" id="resetTimer">Reset</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container panel">
+        <div class="card-title"><div><h2>Weekly board</h2><p>Scroll sideways on smaller screens.</p></div></div>
+        <div class="week-grid" id="weekBoard"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-row"><span>StudyPilot student workspace</span><span></span></div></footer>
+</body>
+</html>

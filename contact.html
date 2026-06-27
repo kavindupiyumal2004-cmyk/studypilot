@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | StudyPilot</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script defer src="assets/js/app.js"></script>
+</head>
+<body data-page="contact">
+  <header class="topbar">
+    <nav class="nav container">
+      <a class="brand" href="index.html"><span class="brand-mark"><svg viewBox="0 0 24 24" fill="none"><path d="M6 5.5h8.5A3.5 3.5 0 0 1 18 9v10H7.5A3.5 3.5 0 0 1 4 15.5V7.5A2 2 0 0 1 6 5.5Z" stroke="currentColor" stroke-width="2"/><path d="M8 9h6M8 12.5h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span>StudyPilot</span></a>
+      <div class="nav-links" id="navLinks"><a href="index.html" data-nav="home">Dashboard</a><a href="tasks.html" data-nav="tasks">Tasks</a><a href="planner.html" data-nav="planner">Planner</a><a href="resources.html" data-nav="resources">Resources</a><a href="contact.html" data-nav="contact">Contact</a></div>
+      <div class="nav-actions"><button class="icon-btn" id="themeBtn"><span id="themeIcon">☾</span></button><button class="menu-btn" id="menuBtn"><svg viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button></div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-head">
+      <div class="container page-title">
+        <div>
+          <span class="eyebrow">Contact</span>
+          <h1>Send a message.</h1>
+          <p class="lead">Use the form for feedback, account questions or feature requests. The validation runs on the browser before submitting.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container card contact-card">
+        <div class="card-inner">
+          <div class="success-box" id="contactSuccess">Message checked successfully. Thank you for your feedback.</div>
+          <div class="card-title"><div><h2>Feedback form</h2><p>All required fields must be completed.</p></div></div>
+          <form id="contactForm" novalidate>
+            <div class="inline-fields">
+              <div class="field"><label for="name">Name</label><input class="input" id="name" placeholder="Your name"><div class="error" data-error="name">Name is required.</div></div>
+              <div class="field"><label for="email">Email</label><input class="input" id="email" placeholder="name@example.com"><div class="error" data-error="email">Enter a valid email address.</div></div>
+            </div>
+            <div class="field"><label for="reason">Reason</label><select class="select" id="reason"><option>General feedback</option><option>Task manager issue</option><option>Planner request</option><option>Resource suggestion</option></select></div>
+            <div class="field"><label for="message">Message</label><textarea class="textarea" id="message" placeholder="Write your message here..."></textarea><div class="error" data-error="message">Message is required.</div></div>
+            <button class="btn btn-primary" type="submit">Submit message</button>
+          </form>
+        </div>
+        <aside class="card-inner">
+          <div class="card-title"><div><h2>Support details</h2><p>For student planner information.</p></div></div>
+          <div class="info-list">
+            <div class="info-item"><span>📍</span><div><b>Campus desk</b><span>Student Services Building</span></div></div>
+            <div class="info-item"><span>✉️</span><div><b>Email</b><span>support@studypilot.edu</span></div></div>
+            <div class="info-item"><span>⏱️</span><div><b>Hours</b><span>Mon–Fri, 9.00 AM – 4.00 PM</span></div></div>
+          </div>
+          <div class="faq">
+            <details open><summary>Does the app need internet?</summary><p>No. The planner works in the browser after loading the files because the data is saved with localStorage.</p></details>
+            <details><summary>Can tasks be backed up?</summary><p>Yes. The task page includes an export button that downloads a JSON backup.</p></details>
+            <details><summary>Is this mobile friendly?</summary><p>Yes. The layout changes for phones, tablets and desktop screens.</p></details>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-row"><span>StudyPilot student workspace</span><span>contact</span></div></footer>
+</body>
+</html>
